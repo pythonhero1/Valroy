@@ -177,17 +177,66 @@ const schema = {
       </section>
 
       <section id="pricing" class="bg-[#efe6dc] py-24 sm:py-32">
-        <div class="container-shell grid items-center gap-14 lg:grid-cols-[.92fr_1.08fr] lg:gap-24">
-          <div class="reveal">
-            <p class="eyebrow mb-5 text-copper">Simple starting point</p>
-            <h2 class="section-title">A professional first page for one fixed price.</h2>
-            <p class="body-copy mt-7">Start with the page that matters most. We agree the scope through Fiverr before the order, so you know what is included, when it will be delivered, and what happens next.</p>
-            <div class="mt-8 border-l-2 border-copper pl-5 text-sm leading-6 text-[#6d5a50]">Need several pages, booking, ecommerce, or advanced functionality? Message me first for a clear custom offer.</div>
+        <div class="container-shell">
+          <div class="reveal mx-auto max-w-4xl text-center">
+            <p class="eyebrow mb-5 text-copper">Clear fixed-price options</p>
+            <h2 class="section-title">Choose the Wix service that fits your project.</h2>
+            <p class="body-copy mx-auto mt-7 max-w-3xl">Select your page count, product quantity, or optimization service to see an immediate planning price. Your exact requirements are confirmed through Fiverr before the order begins.</p>
           </div>
-          <div class="reveal overflow-hidden rounded-3xl bg-ink text-white shadow-[0_30px_90px_rgba(55,31,20,.22)]">
-            <div class="border-b border-white/10 px-8 py-7 sm:px-11"><div class="flex items-center justify-between gap-4"><div><p class="eyebrow text-gold">Wix launch offer</p><h3 class="mt-3 font-display text-2xl font-bold">Design or redesign</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/45">Fixed price</span><strong class="font-display text-5xl tracking-[-.06em]">$50</strong></div></div></div>
-            <div class="px-8 py-8 sm:px-11"><ul class="grid gap-4 text-sm text-white/76"><li class="flex gap-3"><b class="text-gold">✓</b> One conversion-focused page or homepage redesign</li><li class="flex gap-3"><b class="text-gold">✓</b> Desktop and mobile responsive layout</li><li class="flex gap-3"><b class="text-gold">✓</b> Contact form and content upload</li><li class="flex gap-3"><b class="text-gold">✓</b> Basic on-page SEO setup</li><li class="flex gap-3"><b class="text-gold">✓</b> Revisions within the agreed scope</li><li class="flex gap-3"><b class="text-gold">✓</b> Delivery and communication through Fiverr</li></ul><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring mt-8 flex min-h-14 items-center justify-center rounded-xl bg-fiverr px-6 font-extrabold text-[#073d25] transition hover:bg-[#2ad982]">Discuss your $50 project</a><p class="mt-4 text-center text-xs text-white/38">Final scope is confirmed before ordering.</p></div>
+
+          <div class="mt-14 grid gap-5 lg:grid-cols-2">
+            <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-ink text-white shadow-[0_26px_75px_rgba(55,31,20,.16)]">
+              <div class="border-b border-white/10 p-7 sm:p-9">
+                <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-gold">Single page</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Landing page</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/40">Fixed price</span><strong class="font-display text-5xl tracking-[-.06em]">$50</strong></div></div>
+              </div>
+              <div class="flex flex-1 flex-col p-7 sm:p-9">
+                <p class="leading-7 text-white/60">A focused Wix landing page, homepage, or one-page website designed to present one clear offer.</p>
+                <ul class="mt-6 grid gap-3 text-sm text-white/75"><li>✓ Responsive desktop and mobile design</li><li>✓ Contact form and content placement</li><li>✓ Basic on-page SEO setup</li><li>✓ Revisions within the agreed scope</li></ul>
+                <a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring mt-8 flex min-h-13 items-center justify-center rounded-xl bg-fiverr px-5 font-extrabold text-[#073d25] transition hover:bg-[#2ad982]">Discuss the $50 landing page</a>
+              </div>
+            </article>
+
+            <article class="reveal flex flex-col rounded-3xl border border-[#d9cbbf] bg-white p-7 shadow-[0_20px_60px_rgba(55,31,20,.07)] sm:p-9">
+              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-copper">Multi-page website</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Business website</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-[#8a776d]">Fixed price</span><strong id="multi-page-price" class="font-display text-5xl tracking-[-.06em]">$110</strong></div></div>
+              <p class="mt-6 leading-7 text-[#766359]">Choose between 3 and 10 professionally designed pages. The price increases by $30 for every additional page after the first.</p>
+              <label for="multi-page-select" class="mt-7 text-sm font-extrabold">Number of pages</label>
+              <div class="relative mt-2">
+                <select id="multi-page-select" class="focus-ring min-h-13 w-full appearance-none rounded-xl border border-[#d9cbbf] bg-[#faf7f3] px-4 pr-12 font-bold text-ink">
+                  <option value="3" data-price="110">3 pages</option><option value="4" data-price="140">4 pages</option><option value="5" data-price="170">5 pages</option><option value="6" data-price="200">6 pages</option><option value="7" data-price="230">7 pages</option><option value="8" data-price="260">8 pages</option><option value="9" data-price="290">9 pages</option><option value="10" data-price="320">10 pages</option>
+                </select>
+                <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-lg text-copper" aria-hidden="true">⌄</span>
+              </div>
+              <a id="multi-page-cta" href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring mt-8 flex min-h-13 items-center justify-center rounded-xl bg-ink px-5 font-extrabold text-white transition hover:bg-cocoa">Discuss 3 pages for $110</a>
+            </article>
+
+            <article class="reveal flex flex-col rounded-3xl border border-[#d9cbbf] bg-white p-7 shadow-[0_20px_60px_rgba(55,31,20,.07)] sm:p-9">
+              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-copper">Wix online store</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Ecommerce website</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-[#8a776d]">Fixed price</span><strong id="store-price" class="font-display text-5xl tracking-[-.06em]">$180</strong></div></div>
+              <p class="mt-6 leading-7 text-[#766359]">Select how many products need to be added and organized. Store design, responsive setup, cart, checkout, and payment configuration are included.</p>
+              <label for="store-product-select" class="mt-7 text-sm font-extrabold">Number of products</label>
+              <div class="relative mt-2">
+                <select id="store-product-select" class="focus-ring min-h-13 w-full appearance-none rounded-xl border border-[#d9cbbf] bg-[#faf7f3] px-4 pr-12 font-bold text-ink">
+                  <option value="10" data-price="180">Up to 10 products</option><option value="20" data-price="205">Up to 20 products</option><option value="30" data-price="230">Up to 30 products</option><option value="40" data-price="255">Up to 40 products</option><option value="50" data-price="280">Up to 50 products</option><option value="60" data-price="305">Up to 60 products</option><option value="70" data-price="330">Up to 70 products</option><option value="80" data-price="355">Up to 80 products</option><option value="90" data-price="380">Up to 90 products</option><option value="100" data-price="405">Up to 100 products</option><option value="100+" data-price="custom">More than 100 products</option>
+                </select>
+                <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-lg text-copper" aria-hidden="true">⌄</span>
+              </div>
+              <a id="store-cta" href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring mt-8 flex min-h-13 items-center justify-center rounded-xl bg-ink px-5 font-extrabold text-white transition hover:bg-cocoa">Discuss 10 products for $180</a>
+            </article>
+
+            <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-[#2a1813] p-7 text-white shadow-[0_26px_75px_rgba(55,31,20,.14)] sm:p-9">
+              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-gold">Improve your website</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">SEO & accessibility</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/40">Fixed price</span><strong id="optimization-price" class="font-display text-5xl tracking-[-.06em]">$75</strong></div></div>
+              <p class="mt-6 leading-7 text-white/60">Choose a focused SEO setup, an accessibility improvement service, or combine both for a stronger and more inclusive Wix website.</p>
+              <label for="optimization-select" class="mt-7 text-sm font-extrabold">Optimization service</label>
+              <div class="relative mt-2">
+                <select id="optimization-select" class="pricing-dark-select focus-ring min-h-13 w-full appearance-none rounded-xl border border-white/15 bg-white/[.07] px-4 pr-12 font-bold text-white">
+                  <option value="seo" data-price="75" data-label="Wix SEO setup">Wix SEO setup — $75</option><option value="accessibility" data-price="90" data-label="accessibility improvements">Accessibility improvements — $90</option><option value="combined" data-price="150" data-label="SEO and accessibility">SEO + accessibility — $150</option>
+                </select>
+                <span class="pointer-events-none absolute right-4 top-1/2 -translate-y-1/2 text-lg text-gold" aria-hidden="true">⌄</span>
+              </div>
+              <a id="optimization-cta" href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring mt-8 flex min-h-13 items-center justify-center rounded-xl bg-gold px-5 font-extrabold text-ink transition hover:bg-[#ffda76]">Discuss Wix SEO setup for $75</a>
+            </article>
           </div>
+
+          <p class="mx-auto mt-8 max-w-3xl text-center text-sm leading-6 text-[#7c675c]">These fixed planning prices cover the listed standard scope. Advanced integrations, custom functionality, premium apps, content writing, and unusually complex requirements are confirmed separately through a Fiverr custom offer.</p>
         </div>
       </section>
 
@@ -306,6 +355,48 @@ const schema = {
         });
       }, { passive: true });
       updatePortfolioControls();
+
+      const multiPageSelect = document.querySelector<HTMLSelectElement>('#multi-page-select');
+      const multiPagePrice = document.querySelector<HTMLElement>('#multi-page-price');
+      const multiPageCta = document.querySelector<HTMLAnchorElement>('#multi-page-cta');
+      const storeProductSelect = document.querySelector<HTMLSelectElement>('#store-product-select');
+      const storePrice = document.querySelector<HTMLElement>('#store-price');
+      const storeCta = document.querySelector<HTMLAnchorElement>('#store-cta');
+      const optimizationSelect = document.querySelector<HTMLSelectElement>('#optimization-select');
+      const optimizationPrice = document.querySelector<HTMLElement>('#optimization-price');
+      const optimizationCta = document.querySelector<HTMLAnchorElement>('#optimization-cta');
+
+      const updateMultiPagePrice = () => {
+        const option = multiPageSelect?.selectedOptions[0];
+        if (!option || !multiPagePrice || !multiPageCta) return;
+        const price = option.dataset.price;
+        multiPagePrice.textContent = `$${price}`;
+        multiPageCta.textContent = `Discuss ${option.value} pages for $${price}`;
+      };
+
+      const updateStorePrice = () => {
+        const option = storeProductSelect?.selectedOptions[0];
+        if (!option || !storePrice || !storeCta) return;
+        const price = option.dataset.price;
+        const isCustom = price === 'custom';
+        storePrice.textContent = isCustom ? 'Custom' : `$${price}`;
+        storeCta.textContent = isCustom ? 'Discuss a 100+ product store' : `Discuss ${option.value} products for $${price}`;
+      };
+
+      const updateOptimizationPrice = () => {
+        const option = optimizationSelect?.selectedOptions[0];
+        if (!option || !optimizationPrice || !optimizationCta) return;
+        const price = option.dataset.price;
+        optimizationPrice.textContent = `$${price}`;
+        optimizationCta.textContent = `Discuss ${option.dataset.label} for $${price}`;
+      };
+
+      multiPageSelect?.addEventListener('change', updateMultiPagePrice);
+      storeProductSelect?.addEventListener('change', updateStorePrice);
+      optimizationSelect?.addEventListener('change', updateOptimizationPrice);
+      updateMultiPagePrice();
+      updateStorePrice();
+      updateOptimizationPrice();
     </script>
   </body>
 </html>

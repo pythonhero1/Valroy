@@ -40,6 +40,7 @@ body {
 .sample-accent { color: var(--sample-accent); }
 .sample-button { background: var(--sample-accent); }
 .sample-glow { background: var(--sample-accent); }
+.pricing-dark-select option { background: #fff; color: #17110f; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
