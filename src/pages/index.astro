@@ -66,6 +66,7 @@ const schema = {
   name: 'Valroy Wix Website Design',
   description: 'Professional Wix website design and Wix website redesign for service businesses, entrepreneurs and growing brands.',
   email: 'Valroysmith0@gmail.com',
+  logo: '/images/valroy-logo.png',
   url: fiverrUrl,
   priceRange: '$50+',
   areaServed: 'Worldwide',
@@ -87,7 +88,8 @@ const schema = {
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%232a1813%22/><text x=%2250%22 y=%2266%22 text-anchor=%22middle%22 font-size=%2250%22 font-family=%22Arial%22 font-weight=%22700%22 fill=%22%23f4c75b%22>V</text></svg>" />
+    <link rel="icon" type="image/png" href="/images/valroy-logo.png" />
+    <link rel="apple-touch-icon" href="/images/valroy-logo.png" />
     <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
     <title>Valroy | Wix Website Design & Redesign</title>
   </head>
@@ -96,7 +98,7 @@ const schema = {
     <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#1b100d]/88 text-white backdrop-blur-xl">
       <div class="container-shell flex h-[4.75rem] items-center justify-between">
         <a href="#main-content" class="focus-ring flex items-center gap-3 rounded-lg" aria-label="Valroy home">
-          <span class="grid size-10 place-items-center rounded-xl border border-gold/40 bg-white/5 font-display text-lg font-bold text-gold">VP</span>
+          <img src="/images/valroy-logo.png" alt="" width="48" height="48" class="size-12 shrink-0 rounded-full object-contain" />
           <span class="font-display text-lg font-bold tracking-[.16em]">VALROY</span>
         </a>
         <nav class="hidden items-center gap-8 text-sm font-semibold text-white/75 md:flex" aria-label="Main navigation">
@@ -367,7 +369,7 @@ const schema = {
     </main>
 
     <footer class="bg-[#140c0a] py-10 text-white">
-      <div class="container-shell flex flex-col justify-between gap-8 md:flex-row md:items-center"><div><div class="font-display text-xl font-bold tracking-[.14em]">VALROY</div><p class="mt-2 text-sm text-white/65">Professional Wix website design & redesign.</p></div><div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-white/75"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring rounded hover:text-white">Fiverr profile</a><a href={whatsappUrl} target="_blank" rel="noreferrer" class="focus-ring rounded hover:text-white">WhatsApp: +1 801 384 8265</a><a href={emailUrl} class="focus-ring rounded hover:text-white">Valroysmith0@gmail.com</a><a href="#main-content" class="focus-ring rounded hover:text-white">Back to top</a></div></div>
+      <div class="container-shell flex flex-col justify-between gap-8 md:flex-row md:items-center"><div class="flex items-center gap-4"><img src="/images/valroy-logo.png" alt="Valroy logo" width="64" height="64" loading="lazy" class="size-16 shrink-0 rounded-full object-contain" /><div><div class="font-display text-xl font-bold tracking-[.14em]">VALROY</div><p class="mt-2 text-sm text-white/65">Professional Wix website design & redesign.</p></div></div><div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-white/75"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring rounded hover:text-white">Fiverr profile</a><a href={whatsappUrl} target="_blank" rel="noreferrer" class="focus-ring rounded hover:text-white">WhatsApp: +1 801 384 8265</a><a href={emailUrl} class="focus-ring rounded hover:text-white">Valroysmith0@gmail.com</a><a href="#main-content" class="focus-ring rounded hover:text-white">Back to top</a></div></div>
       <div class="container-shell mt-8 border-t border-white/10 pt-6 text-xs text-white/60">© {new Date().getFullYear()} Valroy. Fiverr is a third-party marketplace; all orders and refunds are subject to Fiverr’s current terms and policies.</div>
     </footer>
 
