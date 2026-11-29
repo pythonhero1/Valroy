@@ -17,35 +17,86 @@ const portfolioSamples = [
   {
     number: '01',
     title: 'BLU BLU',
-    category: 'Wix website redesign',
+    category: 'Completed Wix redesign',
     eyebrow: 'Beauty & wellbeing',
     headline: 'A cleaner website that helps visitors explore treatments and book.',
     description: 'A responsive Wix redesign for a Woodford Green beauty and wellbeing business, with clearer treatments, trust signals, and booking options.',
     url: 'https://www.blublu.uk/',
+    linkLabel: 'View live website',
     accent: '#72a9dc',
     surface: '#edf7ff',
   },
   {
     number: '02',
     title: 'KOCOZEE',
-    category: 'Wix ecommerce design',
+    category: 'Wix ecommerce redesign',
     eyebrow: 'Product-led ecommerce',
     headline: 'A simple storefront built around warmth, safety, and easy shopping.',
     description: 'A mobile-friendly Wix shopping experience for children’s winter car seat ponchos, designed to keep the products and purchase path clear.',
     url: 'https://kocozee.com/',
+    linkLabel: 'View live website',
     accent: '#cf789b',
     surface: '#fff0f5',
   },
   {
     number: '03',
     title: 'The Skin Lab',
-    category: 'Wix website refresh',
+    category: 'Ongoing Wix refresh',
     eyebrow: 'Medical aesthetics',
     headline: 'A refined website experience for services, education, and enquiries.',
-    description: 'A growing Wix website for a medical aesthetics practice, with clearer service discovery, professional credibility, and client contact paths.',
+    description: 'An ongoing Wix refresh for a medical aesthetics practice, covering service discovery, professional credibility, and clearer client contact paths.',
     url: 'https://www.lovetheskinlab.com/',
+    linkLabel: 'View client website',
     accent: '#b98a64',
     surface: '#fbf3ec',
+  },
+  {
+    number: '04',
+    title: 'Crafty Team Building',
+    category: 'Wix rebrand project',
+    eyebrow: 'Events & team building',
+    headline: 'A more engaging path from event discovery to enquiry.',
+    description: 'A Wix rebrand and refresh project focused on a stronger landing page and a repeatable event-page experience.',
+    url: 'https://www.craftyteambuilding.co.uk/',
+    linkLabel: 'View client website',
+    accent: '#eb8d45',
+    surface: '#fff3e9',
+  },
+  {
+    number: '05',
+    title: 'Dr. Parsa Peykar',
+    category: 'Wix Studio redesign preview',
+    eyebrow: 'Sport psychology',
+    headline: 'A professional platform for expertise, methods, and media.',
+    description: 'An eight-page Wix Studio redesign direction for a sport psychologist, bringing services, frameworks, podcast content, and contact paths together.',
+    url: 'https://valroysmith0.wixstudio.com/parsapeykar',
+    linkLabel: 'View redesign preview',
+    accent: '#6588b9',
+    surface: '#eef4fb',
+  },
+  {
+    number: '06',
+    title: 'A2MEND',
+    category: 'Wix Classic client project',
+    eyebrow: 'Speaking & consultation',
+    headline: 'A clearer digital journey for education, events, and consultation.',
+    description: 'A Wix client project covering the homepage, speaking, events, consultation, and EMDR education pages.',
+    url: 'https://a2mend.net/',
+    linkLabel: 'View client website',
+    accent: '#769f8b',
+    surface: '#eef7f2',
+  },
+  {
+    number: '07',
+    title: 'Violeta EMDR',
+    category: 'Wix redesign project',
+    eyebrow: 'Mental health education',
+    headline: 'A thoughtful website direction for an established professional practice.',
+    description: 'A multi-page Wix redesign project focused on preserving useful content while improving clarity, structure, and the visitor journey.',
+    url: 'https://www.violeta-emdr.com/mediarequest',
+    linkLabel: 'View client website',
+    accent: '#9a82bd',
+    surface: '#f5f0fb',
   },
 ];
 
@@ -213,7 +264,7 @@ const schema = {
             <div class="max-w-3xl">
               <p class="eyebrow mb-5 text-gold">Recent Wix client work</p>
               <h2 class="section-title">Explore Wix websites I have worked on for real businesses.</h2>
-              <p class="mt-6 max-w-2xl text-lg leading-8 text-white/65">These live projects show how I adapt each Wix website to the client’s brand, services, products, and customer journey.</p>
+              <p class="mt-6 max-w-2xl text-lg leading-8 text-white/65">Browse completed work, ongoing redesigns, and client projects showing how I adapt each Wix website to its brand, services, products, and customer journey.</p>
             </div>
             <div class="flex items-center gap-3">
               <span id="portfolio-status" class="mr-2 min-w-16 text-center font-display text-sm font-bold tracking-[.14em] text-white/65" aria-live="polite">01 / {String(portfolioSamples.length).padStart(2, '0')}</span>
@@ -236,18 +287,18 @@ const schema = {
                       <span class="sample-accent text-xs font-extrabold uppercase tracking-[.14em]">{sample.eyebrow}</span>
                       <h3 class="mt-4 font-display text-[clamp(2rem,4vw,3.35rem)] font-bold leading-[.98] tracking-[-.055em]">{sample.headline}</h3>
                       <p class="mt-5 max-w-md text-sm leading-6 text-black/65">{sample.description}</p>
-                      <a href={sample.url} target="_blank" rel="noreferrer" aria-label={`View the live ${sample.title} website (opens in a new tab)`} class="sample-button focus-ring mt-7 inline-flex min-h-11 items-center rounded-lg px-5 text-sm font-extrabold text-white transition hover:-translate-y-0.5">View live website ↗</a>
+                      <a href={sample.url} target="_blank" rel="noreferrer" aria-label={`Open the ${sample.title} project link (opens in a new tab)`} class="sample-button focus-ring mt-7 inline-flex min-h-11 items-center rounded-lg px-5 text-sm font-extrabold text-white transition hover:-translate-y-0.5">{sample.linkLabel} ↗</a>
                     </div>
                   </div>
                 </div>
                 <div class="flex flex-col justify-between gap-4 px-1 pb-1 pt-6 sm:flex-row sm:items-end">
                   <div><span class="text-xs font-bold uppercase tracking-[.14em] text-gold">{sample.category}</span><h3 class="mt-2 font-display text-2xl font-bold">{sample.title}</h3></div>
-                  <a href={sample.url} target="_blank" rel="noreferrer" class="focus-ring w-fit rounded text-sm font-bold text-white underline decoration-white/35 underline-offset-4 hover:decoration-white">Open project ↗</a>
+                  <a href={sample.url} target="_blank" rel="noreferrer" class="focus-ring w-fit rounded text-sm font-bold text-white underline decoration-white/35 underline-offset-4 hover:decoration-white">{sample.linkLabel} ↗</a>
                 </div>
               </article>
             ))}
           </div>
-          <p class="mt-5 text-xs leading-5 text-white/65">Each link opens the client’s public website in a new tab. More verified Wix projects can be added to this slider as their links become available.</p>
+          <p class="mt-5 text-xs leading-5 text-white/65">Each card is labelled to distinguish completed work, ongoing redesigns, previews, and client websites. Links open in a new tab.</p>
         </div>
       </section>
 
