@@ -217,13 +217,13 @@ const schema = {
         </div>
       </section>
 
-      <div class="container-shell relative z-20 -mt-16 grid grid-cols-2 overflow-hidden rounded-2xl border border-white/10 bg-white/[.06] text-white backdrop-blur-xl md:grid-cols-4">
+      <div class="container-shell relative z-20 -mt-16 grid grid-cols-2 overflow-hidden rounded-2xl border border-white/20 bg-[linear-gradient(135deg,rgba(58,37,31,.94),rgba(30,17,14,.9))] text-white shadow-[0_24px_70px_rgba(20,10,8,.28)] backdrop-blur-xl md:grid-cols-4">
           {[
             ['Level 2', 'Fiverr seller'],
             ['5.0', 'Gig rating'],
             ['11', 'Verified gig reviews'],
             ['~1 hour', 'Average response'],
-          ].map(([value, label]) => <div class="border-white/10 px-5 py-5 first:border-0 md:border-l"><strong class="block font-display text-2xl text-gold">{value}</strong><span class="mt-1 block text-xs font-semibold uppercase tracking-[.11em] text-white/55">{label}</span></div>)}
+          ].map(([value, label]) => <div class="min-h-[104px] border-white/15 bg-white/[.025] px-5 py-5 first:border-0 md:border-l"><strong class="block font-display text-2xl text-[#ffd261]">{value}</strong><span class="mt-1 block text-xs font-bold uppercase tracking-[.11em] text-white/80">{label}</span></div>)}
       </div>
 
       <section id="preview" class="bg-white py-20 sm:py-24">
@@ -485,7 +485,7 @@ const schema = {
       href={whatsappUrl}
       aria-label="Open the WhatsApp app and chat with Valroy"
       title="Chat with Valroy on WhatsApp"
-      class="focus-ring group fixed bottom-24 right-4 z-40 grid size-14 place-items-center rounded-full bg-[#25d366] text-white shadow-[0_16px_45px_rgba(37,211,102,.38)] transition hover:-translate-y-1 hover:bg-[#20bd5a] md:bottom-6 md:right-6 md:size-16"
+      class="focus-ring group fixed bottom-6 right-6 z-40 hidden size-16 place-items-center rounded-full bg-[#25d366] text-white shadow-[0_16px_45px_rgba(37,211,102,.38)] transition hover:-translate-y-1 hover:bg-[#20bd5a] md:grid"
     >
       <span class="pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap rounded-lg bg-[#1b100d] px-3 py-2 text-sm font-bold text-white opacity-0 shadow-xl transition group-hover:opacity-100 group-focus-visible:opacity-100 md:block">Chat on WhatsApp</span>
       <svg aria-hidden="true" viewBox="0 0 24 24" class="size-7 md:size-8" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
