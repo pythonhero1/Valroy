@@ -12,6 +12,19 @@ const faqs = [
   ['How do we get started?', 'Choose “Message me on Fiverr” and send your current website link, your goal, and whether you need a new design or a redesign. I normally respond within about one hour.'],
 ];
 
+const portfolioSamples = [
+  { number: '01', title: 'Professional Services', category: 'Wix website design', eyebrow: 'Built for credibility', headline: 'A sharper website for a business ready to grow.', accent: '#f4c75b', surface: '#fff8e8' },
+  { number: '02', title: 'Beauty & Wellness', category: 'Wix website redesign', eyebrow: 'Calm and elevated', headline: 'An inviting experience that turns interest into bookings.', accent: '#d79791', surface: '#fff1ee' },
+  { number: '03', title: 'Business Consulting', category: 'Wix website design', eyebrow: 'Expertise made clear', headline: 'A confident digital presence for trusted advice.', accent: '#7da89a', surface: '#edf7f3' },
+  { number: '04', title: 'Restaurant & Dining', category: 'Wix website redesign', eyebrow: 'Designed to tempt', headline: 'A memorable first taste before guests arrive.', accent: '#dd8b50', surface: '#fff1e5' },
+  { number: '05', title: 'Real Estate', category: 'Wix website design', eyebrow: 'Property presented well', headline: 'A polished showcase that makes every listing feel valuable.', accent: '#9a8bd0', surface: '#f3f0ff' },
+  { number: '06', title: 'Coach & Personal Brand', category: 'Wix website redesign', eyebrow: 'Personality with purpose', headline: 'A personal brand website built around connection.', accent: '#e4ad48', surface: '#fff8e9' },
+  { number: '07', title: 'Creative Studio', category: 'Wix website design', eyebrow: 'Work worth exploring', headline: 'A visual portfolio that lets the strongest ideas lead.', accent: '#739bd3', surface: '#eef5ff' },
+  { number: '08', title: 'Construction Services', category: 'Wix website redesign', eyebrow: 'Built on trust', headline: 'A dependable website for serious projects and enquiries.', accent: '#d28a42', surface: '#fbf2e8' },
+  { number: '09', title: 'Online Store', category: 'Wix website design', eyebrow: 'Products made desirable', headline: 'A smoother path from product discovery to purchase.', accent: '#bd78a4', surface: '#fff0f8' },
+  { number: '10', title: 'Local Service Business', category: 'Wix website redesign', eyebrow: 'Easy to choose', headline: 'A clear local website that helps customers act quickly.', accent: '#74a68b', surface: '#eef8f2' },
+];
+
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
@@ -106,31 +119,47 @@ const schema = {
         </div>
       </section>
 
-      <section class="bg-[#1b100d] py-24 text-white sm:py-32">
+      <section id="portfolio" class="overflow-hidden bg-[#1b100d] py-24 text-white sm:py-32">
         <div class="container-shell">
-          <div class="reveal max-w-3xl">
-            <p class="eyebrow mb-5 text-gold">The redesign difference</p>
-            <h2 class="section-title">Same business. A much stronger first impression.</h2>
-          </div>
-          <div class="mt-14 grid gap-6 lg:grid-cols-2">
-            <div class="reveal rounded-2xl border border-white/10 bg-white/[.04] p-4 sm:p-7">
-              <div class="overflow-hidden rounded-xl border border-white/10 bg-[#efebe5] text-[#655b55]">
-                <div class="flex h-10 items-center gap-2 bg-[#d9d4cd] px-4"><i class="size-2.5 rounded-full bg-[#b4ada6]"></i><i class="size-2.5 rounded-full bg-[#b4ada6]"></i><i class="size-2.5 rounded-full bg-[#b4ada6]"></i></div>
-                <div class="grid min-h-[330px] place-items-center p-9 text-center"><div><span class="text-xs uppercase tracking-widest">Your company</span><h3 class="mt-5 font-serif text-3xl">Welcome to our website</h3><p class="mx-auto mt-4 max-w-sm text-sm leading-6">We offer many services. Please look around to learn more about us and what we do.</p><span class="mt-7 inline-block border border-[#aaa199] px-5 py-2 text-xs">Learn more</span></div></div>
-              </div>
-              <p class="mt-5 font-display text-xl font-bold">Before: easy to overlook</p>
-              <p class="mt-2 text-white/55">Generic messaging, weak hierarchy, and no clear reason to act.</p>
+          <div class="reveal flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
+            <div class="max-w-3xl">
+              <p class="eyebrow mb-5 text-gold">Selected Wix samples</p>
+              <h2 class="section-title">Ten website directions. One standard of quality.</h2>
+              <p class="mt-6 max-w-2xl text-lg leading-8 text-white/55">Browse the prepared portfolio slider. The final screenshots and live website links can be added as soon as you provide them.</p>
             </div>
-            <div class="reveal rounded-2xl border border-gold/25 bg-[#2a1813] p-4 shadow-[0_25px_80px_rgba(0,0,0,.25)] sm:p-7">
-              <div class="overflow-hidden rounded-xl border border-white/10 bg-[#fbf7f0] text-ink">
-                <div class="flex h-10 items-center justify-between bg-white px-4"><strong class="text-xs tracking-widest">YOUR BRAND</strong><span class="rounded-md bg-ink px-3 py-1 text-[10px] font-bold text-white">BOOK A CALL</span></div>
-                <div class="grid min-h-[330px] content-center bg-[radial-gradient(circle_at_78%_40%,#f4c75b_0,transparent_25%)] p-9"><span class="eyebrow text-copper">Trusted local specialist</span><h3 class="mt-4 max-w-md font-display text-4xl font-bold leading-[.98] tracking-[-.05em]">The result your customer is already looking for.</h3><p class="mt-4 max-w-sm text-sm leading-6 text-[#6d5a50]">Clear value. Professional presentation. One confident next step.</p><span class="mt-6 w-fit rounded-lg bg-ink px-5 py-2.5 text-xs font-bold text-white">Get started</span></div>
-              </div>
-              <p class="mt-5 font-display text-xl font-bold text-gold">After: built to earn attention</p>
-              <p class="mt-2 text-white/55">A polished message, intentional layout, and focused conversion path.</p>
+            <div class="flex items-center gap-3">
+              <span id="portfolio-status" class="mr-2 min-w-16 text-center font-display text-sm font-bold tracking-[.14em] text-white/55" aria-live="polite">01 / 10</span>
+              <button id="portfolio-prev" type="button" class="focus-ring min-h-11 rounded-xl border border-white/15 px-4 text-sm font-bold text-white/45 transition hover:border-white/30 hover:text-white disabled:cursor-not-allowed disabled:opacity-30" aria-label="Show previous website sample" disabled>Previous</button>
+              <button id="portfolio-next" type="button" class="focus-ring min-h-11 rounded-xl bg-gold px-4 text-sm font-extrabold text-ink transition hover:bg-[#ffda76]" aria-label="Show next website sample">Next</button>
             </div>
           </div>
-          <p class="mt-5 text-xs text-white/35">Illustrative redesign concept. Your final design is created around your own brand, content, and goals.</p>
+
+          <div id="portfolio-slider" class="portfolio-track mt-14 flex snap-x snap-mandatory gap-5 overflow-x-auto" tabindex="0" aria-label="Wix website samples">
+            {portfolioSamples.map((sample) => (
+              <article class="reveal min-w-[88%] snap-start rounded-3xl border border-white/10 bg-white/[.045] p-4 sm:min-w-[68%] sm:p-6 lg:min-w-[calc(50%_-_0.75rem)]" data-portfolio-slide>
+                <div class="overflow-hidden rounded-2xl border border-white/10 bg-white text-ink shadow-[0_22px_70px_rgba(0,0,0,.22)]" style={`--sample-accent:${sample.accent};--sample-surface:${sample.surface};`}>
+                  <div class="flex h-11 items-center justify-between border-b border-black/5 bg-white px-4">
+                    <div class="flex items-center gap-1.5" aria-hidden="true"><i class="size-2.5 rounded-full bg-black/15"></i><i class="size-2.5 rounded-full bg-black/15"></i><i class="size-2.5 rounded-full bg-black/15"></i></div>
+                    <span class="text-[10px] font-extrabold uppercase tracking-[.14em] text-black/45">Website sample {sample.number}</span>
+                  </div>
+                  <div class="sample-canvas relative grid min-h-[350px] content-center overflow-hidden p-7 sm:min-h-[390px] sm:p-10">
+                    <div class="sample-glow absolute -right-16 top-8 size-64 rounded-full opacity-35 blur-3xl"></div>
+                    <div class="relative z-10 max-w-[28rem]">
+                      <span class="sample-accent text-xs font-extrabold uppercase tracking-[.14em]">{sample.eyebrow}</span>
+                      <h3 class="mt-4 font-display text-[clamp(2rem,4vw,3.35rem)] font-bold leading-[.98] tracking-[-.055em]">{sample.headline}</h3>
+                      <p class="mt-5 max-w-sm text-sm leading-6 text-black/55">Responsive design, focused messaging, and a clear path for visitors to take action.</p>
+                      <span class="sample-button mt-7 inline-flex min-h-11 items-center rounded-lg px-5 text-sm font-extrabold text-white">Explore the website</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col justify-between gap-4 px-1 pb-1 pt-6 sm:flex-row sm:items-end">
+                  <div><span class="text-xs font-bold uppercase tracking-[.14em] text-gold">{sample.category}</span><h3 class="mt-2 font-display text-2xl font-bold">{sample.title}</h3></div>
+                  <span class="text-sm font-semibold text-white/40">Live link coming soon</span>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p class="mt-5 text-xs text-white/35">The current slides are structured placeholders. Screenshots, project names, descriptions, and URLs will be replaced with your supplied portfolio details.</p>
         </div>
       </section>
 
@@ -235,6 +264,48 @@ const schema = {
         }
       }), { threshold: 0.12 });
       document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+      const portfolioSlider = document.querySelector<HTMLElement>('#portfolio-slider');
+      const portfolioSlides = Array.from(document.querySelectorAll<HTMLElement>('[data-portfolio-slide]'));
+      const portfolioPrev = document.querySelector<HTMLButtonElement>('#portfolio-prev');
+      const portfolioNext = document.querySelector<HTMLButtonElement>('#portfolio-next');
+      const portfolioStatus = document.querySelector<HTMLElement>('#portfolio-status');
+      let activePortfolioSlide = 0;
+      let portfolioScrollFrame = 0;
+
+      const updatePortfolioControls = () => {
+        if (!portfolioStatus || !portfolioPrev || !portfolioNext) return;
+        portfolioStatus.textContent = `${String(activePortfolioSlide + 1).padStart(2, '0')} / ${String(portfolioSlides.length).padStart(2, '0')}`;
+        portfolioPrev.disabled = activePortfolioSlide === 0;
+        portfolioNext.disabled = activePortfolioSlide === portfolioSlides.length - 1;
+      };
+
+      const showPortfolioSlide = (index) => {
+        const nextIndex = Math.max(0, Math.min(index, portfolioSlides.length - 1));
+        portfolioSlides[nextIndex]?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+        activePortfolioSlide = nextIndex;
+        updatePortfolioControls();
+      };
+
+      portfolioPrev?.addEventListener('click', () => showPortfolioSlide(activePortfolioSlide - 1));
+      portfolioNext?.addEventListener('click', () => showPortfolioSlide(activePortfolioSlide + 1));
+      portfolioSlider?.addEventListener('keydown', (event) => {
+        if (event.key === 'ArrowLeft') { event.preventDefault(); showPortfolioSlide(activePortfolioSlide - 1); }
+        if (event.key === 'ArrowRight') { event.preventDefault(); showPortfolioSlide(activePortfolioSlide + 1); }
+      });
+      portfolioSlider?.addEventListener('scroll', () => {
+        cancelAnimationFrame(portfolioScrollFrame);
+        portfolioScrollFrame = requestAnimationFrame(() => {
+          if (!portfolioSlider) return;
+          activePortfolioSlide = portfolioSlides.reduce((closestIndex, slide, index) => {
+            const currentDistance = Math.abs(slide.offsetLeft - portfolioSlider.scrollLeft);
+            const closestDistance = Math.abs((portfolioSlides[closestIndex]?.offsetLeft ?? 0) - portfolioSlider.scrollLeft);
+            return currentDistance < closestDistance ? index : closestIndex;
+          }, 0);
+          updatePortfolioControls();
+        });
+      }, { passive: true });
+      updatePortfolioControls();
     </script>
   </body>
 </html>

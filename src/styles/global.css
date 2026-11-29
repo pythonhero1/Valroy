@@ -34,6 +34,12 @@ body {
 .focus-ring:focus-visible { outline: 3px solid #f4c75b; outline-offset: 4px; }
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .65s ease, transform .65s ease; }
 .reveal.is-visible { opacity: 1; transform: translateY(0); }
+.portfolio-track { scrollbar-width: none; scroll-behavior: smooth; }
+.portfolio-track::-webkit-scrollbar { display: none; }
+.sample-canvas { background: var(--sample-surface); }
+.sample-accent { color: var(--sample-accent); }
+.sample-button { background: var(--sample-accent); }
+.sample-glow { background: var(--sample-accent); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
