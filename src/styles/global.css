@@ -5,7 +5,7 @@
   --font-display: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
   --color-ink: #17110f;
   --color-cocoa: #2a1813;
-  --color-copper: #b76d32;
+  --color-copper: #94501f;
   --color-gold: #f4c75b;
   --color-cream: #fbf7f0;
   --color-mist: #eee5db;
@@ -24,6 +24,22 @@ body {
   font-family: var(--font-sans);
   text-rendering: optimizeLegibility;
 }
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 100;
+  transform: translateY(-160%);
+  border-radius: .75rem;
+  background: #f4c75b;
+  color: #17110f;
+  padding: .75rem 1rem;
+  font-weight: 800;
+  transition: transform .2s ease;
+}
+
+.skip-link:focus { transform: translateY(0); }
 
 ::selection { background: #f4c75b; color: #17110f; }
 

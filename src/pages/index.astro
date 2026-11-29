@@ -3,6 +3,7 @@ import '../styles/global.css';
 
 const fiverrUrl = 'https://www.fiverr.com/s/NedNyAV';
 const emailUrl = 'mailto:Valroysmith0@gmail.com?subject=Wix%20Website%20Project&body=Hi%20Valroy%2C%0A%0AI%20would%20like%20help%20with%20my%20Wix%20website.%0A%0ACurrent%20website%3A%20%0AWhat%20I%20need%3A%20New%20design%20%2F%20Redesign%0A%0AThank%20you.';
+const whatsappUrl = 'https://wa.me/18013848265?text=Hi%20Valroy%2C%20I%20would%20like%20help%20with%20my%20Wix%20website.';
 const faqs = [
   ['What is included in the $50 fixed-price offer?', 'A professional one-page Wix website or homepage redesign, mobile optimization, content placement, a contact form, basic on-page SEO setup, and revisions within the agreed scope. Additional pages or advanced features are quoted before work begins.'],
   ['Can you redesign my current Wix website?', 'Yes. I can improve the layout, visual hierarchy, spacing, typography, mobile experience, calls to action, and overall professional appearance while keeping the useful parts of your current content and branding.'],
@@ -91,23 +92,24 @@ const schema = {
     <title>Valroy | Wix Website Design & Redesign</title>
   </head>
   <body class="overflow-x-hidden pb-20 md:pb-0">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#1b100d]/88 text-white backdrop-blur-xl">
       <div class="container-shell flex h-[4.75rem] items-center justify-between">
-        <a href="#top" class="focus-ring flex items-center gap-3 rounded-lg" aria-label="Valroy home">
+        <a href="#main-content" class="focus-ring flex items-center gap-3 rounded-lg" aria-label="Valroy home">
           <span class="grid size-10 place-items-center rounded-xl border border-gold/40 bg-white/5 font-display text-lg font-bold text-gold">VP</span>
           <span class="font-display text-lg font-bold tracking-[.16em]">VALROY</span>
         </a>
         <nav class="hidden items-center gap-8 text-sm font-semibold text-white/75 md:flex" aria-label="Main navigation">
-          <a class="hover:text-white" href="#why">Why redesign</a>
-          <a class="hover:text-white" href="#services">Services</a>
-          <a class="hover:text-white" href="#pricing">Pricing</a>
-          <a class="hover:text-white" href="#faq">FAQ</a>
+          <a class="focus-ring rounded hover:text-white" href="#why">Why redesign</a>
+          <a class="focus-ring rounded hover:text-white" href="#services">Services</a>
+          <a class="focus-ring rounded hover:text-white" href="#pricing">Pricing</a>
+          <a class="focus-ring rounded hover:text-white" href="#faq">FAQ</a>
         </nav>
         <a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring rounded-xl bg-fiverr px-4 py-2.5 text-sm font-extrabold text-[#073d25] shadow-[0_10px_30px_rgba(29,191,115,.18)] transition hover:-translate-y-0.5 hover:bg-[#2ad982]">Message on Fiverr</a>
       </div>
     </header>
 
-    <main id="top">
+    <main id="main-content" tabindex="-1">
       <section class="relative min-h-[760px] overflow-hidden bg-[#1b100d] pb-12 pt-[4.75rem] text-white lg:min-h-[820px] lg:pb-16">
         <img src="/images/valroy-hero.jpg" alt="Valroy, Wix website designer" width="1200" height="750" fetchpriority="high" class="absolute inset-x-0 bottom-0 h-[calc(100%_-_4.75rem)] w-full object-cover object-[67%_top] opacity-60 lg:opacity-100" />
         <div class="absolute inset-0 bg-[linear-gradient(90deg,#1b100d_0%,rgba(27,16,13,.96)_42%,rgba(27,16,13,.08)_76%)]"></div>
@@ -117,11 +119,12 @@ const schema = {
             <p class="eyebrow mb-6 flex items-center gap-3 text-gold"><span class="h-px w-10 bg-gold"></span> Wix design & redesign specialist</p>
             <h1 class="font-display text-[clamp(3rem,6vw,6rem)] font-bold leading-[.92] tracking-[-.055em]">Your website should look <span class="text-gold">ready for business.</span></h1>
             <p class="mt-7 max-w-[610px] text-[clamp(1.05rem,1.8vw,1.25rem)] leading-8 text-white/72">I design and redesign professional Wix websites that build trust, work beautifully on mobile, and guide visitors toward contacting or buying from you.</p>
-            <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+            <div class="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-gold px-7 text-base font-extrabold text-ink shadow-[0_16px_45px_rgba(244,199,91,.18)] transition hover:-translate-y-1 hover:bg-[#ffda76]">Start safely on Fiverr</a>
+              <a href={whatsappUrl} target="_blank" rel="noreferrer" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-[#25d366] px-7 text-base font-extrabold text-[#073d25] transition hover:-translate-y-1 hover:bg-[#4ae27d]">Chat on WhatsApp</a>
               <a href={emailUrl} class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl border border-white/20 bg-white/5 px-7 text-base font-bold text-white transition hover:bg-white/10">Email Valroy</a>
             </div>
-            <p class="mt-5 text-sm text-white/50">Fixed-price launch offer from <strong class="text-white">$50</strong> · No payment by email · Fiverr order protection</p>
+            <p class="mt-5 text-sm text-white/65">Fixed-price launch offer from <strong class="text-white">$50</strong> · No payment by email · Fiverr order protection</p>
           </div>
         </div>
       </section>
@@ -188,12 +191,12 @@ const schema = {
                 </div>
                 <div class="flex flex-col justify-between gap-4 px-1 pb-1 pt-6 sm:flex-row sm:items-end">
                   <div><span class="text-xs font-bold uppercase tracking-[.14em] text-gold">{sample.category}</span><h3 class="mt-2 font-display text-2xl font-bold">{sample.title}</h3></div>
-                  <span class="text-sm font-semibold text-white/40">Live link coming soon</span>
+                  <span class="text-sm font-semibold text-white/60">Live link coming soon</span>
                 </div>
               </article>
             ))}
           </div>
-          <p class="mt-5 text-xs text-white/35">The current slides are structured placeholders. Screenshots, project names, descriptions, and URLs will be replaced with your supplied portfolio details.</p>
+          <p class="mt-5 text-xs text-white/60">The current slides are structured placeholders. Screenshots, project names, descriptions, and URLs will be replaced with your supplied portfolio details.</p>
         </div>
       </section>
 
@@ -221,7 +224,7 @@ const schema = {
           <div class="mt-14 grid gap-5 lg:grid-cols-2">
             <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-ink text-white shadow-[0_26px_75px_rgba(55,31,20,.16)]">
               <div class="border-b border-white/10 p-7 sm:p-9">
-                <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-gold">Single page</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Landing page</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/40">Fixed price</span><strong class="font-display text-5xl tracking-[-.06em]">$50</strong></div></div>
+                <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-gold">Single page</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Landing page</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/60">Fixed price</span><strong class="font-display text-5xl tracking-[-.06em]">$50</strong></div></div>
               </div>
               <div class="flex flex-1 flex-col p-7 sm:p-9">
                 <p class="leading-7 text-white/60">A focused Wix landing page, homepage, or one-page website designed to present one clear offer.</p>
@@ -231,7 +234,7 @@ const schema = {
             </article>
 
             <article class="reveal flex flex-col rounded-3xl border border-[#d9cbbf] bg-white p-7 shadow-[0_20px_60px_rgba(55,31,20,.07)] sm:p-9">
-              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-copper">Multi-page website</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Business website</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-[#8a776d]">Fixed price</span><strong id="multi-page-price" class="font-display text-5xl tracking-[-.06em]">$110</strong></div></div>
+              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-copper">Multi-page website</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Business website</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-[#6d5a50]">Fixed price</span><strong id="multi-page-price" class="font-display text-5xl tracking-[-.06em]">$110</strong></div></div>
               <p class="mt-6 leading-7 text-[#766359]">Choose between 3 and 10 professionally designed pages. The price increases by $30 for every additional page after the first.</p>
               <label for="multi-page-select" class="mt-7 text-sm font-extrabold">Number of pages</label>
               <div class="relative mt-2">
@@ -244,7 +247,7 @@ const schema = {
             </article>
 
             <article class="reveal flex flex-col rounded-3xl border border-[#d9cbbf] bg-white p-7 shadow-[0_20px_60px_rgba(55,31,20,.07)] sm:p-9">
-              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-copper">Wix online store</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Ecommerce website</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-[#8a776d]">Fixed price</span><strong id="store-price" class="font-display text-5xl tracking-[-.06em]">$180</strong></div></div>
+              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-copper">Wix online store</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">Ecommerce website</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-[#6d5a50]">Fixed price</span><strong id="store-price" class="font-display text-5xl tracking-[-.06em]">$180</strong></div></div>
               <p class="mt-6 leading-7 text-[#766359]">Select how many products need to be added and organized. Store design, responsive setup, cart, checkout, and payment configuration are included.</p>
               <label for="store-product-select" class="mt-7 text-sm font-extrabold">Number of products</label>
               <div class="relative mt-2">
@@ -257,7 +260,7 @@ const schema = {
             </article>
 
             <article class="reveal flex flex-col overflow-hidden rounded-3xl bg-[#2a1813] p-7 text-white shadow-[0_26px_75px_rgba(55,31,20,.14)] sm:p-9">
-              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-gold">Improve your website</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">SEO & accessibility</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/40">Fixed price</span><strong id="optimization-price" class="font-display text-5xl tracking-[-.06em]">$75</strong></div></div>
+              <div class="flex items-start justify-between gap-5"><div><p class="eyebrow text-gold">Improve your website</p><h3 class="mt-3 font-display text-3xl font-bold tracking-[-.04em]">SEO & accessibility</h3></div><div class="text-right"><span class="block text-xs uppercase tracking-widest text-white/60">Fixed price</span><strong id="optimization-price" class="font-display text-5xl tracking-[-.06em]">$75</strong></div></div>
               <p class="mt-6 leading-7 text-white/60">Choose a focused SEO setup, an accessibility improvement service, or combine both for a stronger and more inclusive Wix website.</p>
               <label for="optimization-select" class="mt-7 text-sm font-extrabold">Optimization service</label>
               <div class="relative mt-2">
@@ -311,16 +314,16 @@ const schema = {
                     <span class="grid size-12 shrink-0 place-items-center rounded-full bg-[#2a1813] font-display text-lg font-bold text-white" aria-hidden="true">{review.initial}</span>
                     <div class="min-w-0">
                       <h3 class="truncate font-display text-lg font-bold">{review.name}</h3>
-                      <p class="mt-1 text-sm text-[#89756a]"><span aria-hidden="true">{review.flag}</span> {review.country}</p>
+                      <p class="mt-1 text-sm text-[#6d5a50]"><span aria-hidden="true">{review.flag}</span> {review.country}</p>
                     </div>
                   </div>
                   {review.badge && <span class="rounded-full bg-[#f1eeeb] px-3 py-1 text-right text-[.68rem] font-bold leading-4 text-[#66534a]">{review.badge}</span>}
                 </header>
 
                 <div class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1">
-                  <span class="text-lg tracking-[.12em] text-[#e2a51f]" aria-label="5 out of 5 stars">★★★★★</span>
+                  <span class="text-lg tracking-[.12em] text-[#9b6700]" aria-label="5 out of 5 stars">★★★★★</span>
                   <span class="text-sm font-extrabold">5.0</span>
-                  <span class="text-xs font-semibold text-[#89756a]">Verified Fiverr review</span>
+                  <span class="text-xs font-semibold text-[#6d5a50]">Verified Fiverr review</span>
                 </div>
 
                 <blockquote class="mt-5 text-base leading-7 text-[#45372f]">{review.preview}</blockquote>
@@ -335,13 +338,13 @@ const schema = {
                 )}
 
                 <footer class="mt-auto flex gap-7 border-t border-[#eadfd5] pt-6 text-sm">
-                  <div><strong class="block font-display text-base">{review.price}</strong><span class="text-[#89756a]">Price</span></div>
-                  <div class="border-l border-[#ded2c8] pl-7"><strong class="block font-display text-base">{review.duration}</strong><span class="text-[#89756a]">Duration</span></div>
+                  <div><strong class="block font-display text-base">{review.price}</strong><span class="text-[#6d5a50]">Price</span></div>
+                  <div class="border-l border-[#ded2c8] pl-7"><strong class="block font-display text-base">{review.duration}</strong><span class="text-[#6d5a50]">Duration</span></div>
                 </footer>
               </article>
             ))}
           </div>
-          <p class="mt-4 text-xs text-[#8a776d]">Review text reproduced from verified Fiverr feedback provided by these clients.</p>
+          <p class="mt-4 text-xs text-[#6d5a50]">Review text reproduced from verified Fiverr feedback provided by these clients.</p>
         </div>
       </section>
 
@@ -358,17 +361,17 @@ const schema = {
         <div class="absolute -right-20 -top-32 size-96 rounded-full border border-black/10"></div><div class="absolute -right-6 -top-20 size-72 rounded-full border border-black/10"></div>
         <div class="container-shell relative z-10 grid items-center gap-8 lg:grid-cols-[1fr_auto]">
           <div class="reveal"><p class="eyebrow mb-4 text-[#78451f]">Ready when you are</p><h2 class="section-title max-w-4xl">Ready to improve your Wix website?</h2></div>
-          <div class="reveal flex flex-col gap-3 sm:flex-row lg:flex-col"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-ink px-8 font-extrabold text-white transition hover:-translate-y-1">Message me on Fiverr</a><a href={emailUrl} class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl border border-ink/25 px-8 font-extrabold text-ink transition hover:bg-white/30">Send an email</a></div>
+          <div class="reveal flex flex-col gap-3 sm:flex-row lg:flex-col"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-ink px-8 font-extrabold text-white transition hover:-translate-y-1">Message me on Fiverr</a><a href={whatsappUrl} target="_blank" rel="noreferrer" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-[#128c4a] px-8 font-extrabold text-white transition hover:-translate-y-1 hover:bg-[#0d743d]">Chat on WhatsApp</a><a href={emailUrl} class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl border border-ink/40 px-8 font-extrabold text-ink transition hover:bg-white/30">Send an email</a></div>
         </div>
       </section>
     </main>
 
     <footer class="bg-[#140c0a] py-10 text-white">
-      <div class="container-shell flex flex-col justify-between gap-8 md:flex-row md:items-center"><div><div class="font-display text-xl font-bold tracking-[.14em]">VALROY</div><p class="mt-2 text-sm text-white/45">Professional Wix website design & redesign.</p></div><div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-white/65"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="hover:text-white">Fiverr profile</a><a href={emailUrl} class="hover:text-white">Valroysmith0@gmail.com</a><a href="#top" class="hover:text-white">Back to top</a></div></div>
-      <div class="container-shell mt-8 border-t border-white/10 pt-6 text-xs text-white/35">© {new Date().getFullYear()} Valroy. Fiverr is a third-party marketplace; all orders and refunds are subject to Fiverr’s current terms and policies.</div>
+      <div class="container-shell flex flex-col justify-between gap-8 md:flex-row md:items-center"><div><div class="font-display text-xl font-bold tracking-[.14em]">VALROY</div><p class="mt-2 text-sm text-white/65">Professional Wix website design & redesign.</p></div><div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-white/75"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring rounded hover:text-white">Fiverr profile</a><a href={whatsappUrl} target="_blank" rel="noreferrer" class="focus-ring rounded hover:text-white">WhatsApp: +1 801 384 8265</a><a href={emailUrl} class="focus-ring rounded hover:text-white">Valroysmith0@gmail.com</a><a href="#main-content" class="focus-ring rounded hover:text-white">Back to top</a></div></div>
+      <div class="container-shell mt-8 border-t border-white/10 pt-6 text-xs text-white/60">© {new Date().getFullYear()} Valroy. Fiverr is a third-party marketplace; all orders and refunds are subject to Fiverr’s current terms and policies.</div>
     </footer>
 
-    <div class="fixed inset-x-3 bottom-3 z-50 flex gap-2 rounded-2xl border border-white/10 bg-[#1b100d]/95 p-2 shadow-2xl backdrop-blur-xl md:hidden"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring flex min-h-12 flex-1 items-center justify-center rounded-xl bg-fiverr px-4 text-sm font-extrabold text-[#073d25]">Message on Fiverr</a><a href={emailUrl} aria-label="Email Valroy" class="focus-ring grid min-h-12 w-12 place-items-center rounded-xl border border-white/15 text-white">✉</a></div>
+    <div class="fixed inset-x-3 bottom-3 z-50 flex gap-2 rounded-2xl border border-white/20 bg-[#1b100d]/95 p-2 shadow-2xl backdrop-blur-xl md:hidden"><a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring flex min-h-12 flex-1 items-center justify-center rounded-xl bg-fiverr px-4 text-sm font-extrabold text-[#073d25]">Fiverr</a><a href={whatsappUrl} target="_blank" rel="noreferrer" aria-label="Chat with Valroy on WhatsApp" class="focus-ring flex min-h-12 flex-1 items-center justify-center rounded-xl bg-[#128c4a] px-4 text-sm font-extrabold text-white">WhatsApp</a><a href={emailUrl} aria-label="Email Valroy" class="focus-ring grid min-h-12 w-12 place-items-center rounded-xl border border-white/30 text-white">✉</a></div>
 
     <script>
       const observer = new IntersectionObserver((entries) => entries.forEach((entry) => {
