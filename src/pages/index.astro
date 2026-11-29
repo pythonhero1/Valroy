@@ -25,6 +25,40 @@ const portfolioSamples = [
   { number: '10', title: 'Local Service Business', category: 'Wix website redesign', eyebrow: 'Easy to choose', headline: 'A clear local website that helps customers act quickly.', accent: '#74a68b', surface: '#eef8f2' },
 ];
 
+const fiverrReviews = [
+  {
+    name: 'nataliehunter45',
+    initial: 'N',
+    country: 'Canada',
+    flag: '🇨🇦',
+    price: 'US$50',
+    duration: '5 days',
+    preview: "I honestly didn't expect to love this Wix website redesign as much as I do! I've been wanting my website to have a softer, more elegant look that really captures the beauty of my botanical products, and Valroy understood exactly what I had in mind.",
+    more: "The way she brought everything together, from the beautiful product presentation to the colours, layout, and little design details, made such a lovely difference. It feels so much more inviting now, and I can actually see the personality of my brand coming through. I found myself going back to look at the finished homepage several times because I was genuinely excited about how everything turned out. Valroy was wonderful to work with, and I'm so happy I chose her for this project. I would absolutely come back to her for future Wix design work.",
+  },
+  {
+    name: 'stephanos_1',
+    initial: 'S',
+    country: 'United States',
+    flag: '🇺🇸',
+    price: 'US$50',
+    duration: '3 days',
+    preview: "I'm for sure happy with how Valroy improved my Wix website. The homepage looks much cleaner, more elegant, and professional. She did a great job with the layout and product presentation, giving my website a premium feel. Excellent work which she is definitely worth recommending.",
+    more: '',
+  },
+  {
+    name: 'danhunt987',
+    initial: 'D',
+    country: 'United States',
+    flag: '🇺🇸',
+    price: 'US$50',
+    duration: '2 days',
+    badge: 'Ongoing collaboration',
+    preview: "I truly had an outstanding experience working with valroy and I'm genuinely impressed with my homepage redesign. Linda did an excellent job creating a clean, modern, and professional design that perfectly matches the look and feel I wanted for my website.",
+    more: "Communication was smooth, and she understood my requirements well. I'm completely satisfied with the result and would highly recommend her to anyone looking for a professional Wix website redesign service. I would definitely love to work with her again!",
+  },
+];
+
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
@@ -269,14 +303,45 @@ const schema = {
       <section class="bg-cream py-24 sm:py-32">
         <div class="container-shell">
           <div class="reveal flex flex-col justify-between gap-5 md:flex-row md:items-end"><div><p class="eyebrow mb-5 text-copper">Recent Fiverr feedback</p><h2 class="section-title max-w-3xl">Real clients noticed the difference.</h2></div><a href={fiverrUrl} target="_blank" rel="noreferrer" class="font-bold text-copper underline decoration-copper/30 underline-offset-8">View the live Fiverr gig</a></div>
-          <div class="mt-14 grid gap-5 md:grid-cols-3">
-            {[
-              ['nataliehunter45', 'The new design captured the softer, more elegant direction the brand needed.'],
-              ['stephanos_1', 'The homepage became cleaner, more elegant, and more professional, with stronger product presentation.'],
-              ['danhunt987', 'The redesign delivered a clean, modern look and a professional experience across desktop and mobile.'],
-            ].map(([name, copy]) => <figure class="reveal rounded-2xl border border-[#dfd4c7] bg-white p-8"><div class="text-lg tracking-[.2em] text-[#e2a51f]" aria-label="5 out of 5 stars">★★★★★</div><blockquote class="mt-7 text-lg leading-8 text-[#45372f]">{copy}</blockquote><figcaption class="mt-7 text-sm font-extrabold">{name} <span class="font-medium text-[#89756a]">· Fiverr client</span></figcaption></figure>)}
+          <div class="mt-14 grid gap-5 lg:grid-cols-3">
+            {fiverrReviews.map((review) => (
+              <article class="reveal flex flex-col rounded-2xl border border-[#dfd4c7] bg-white p-7 sm:p-8">
+                <header class="flex items-start justify-between gap-4 border-b border-[#eadfd5] pb-5">
+                  <div class="flex min-w-0 items-center gap-3">
+                    <span class="grid size-12 shrink-0 place-items-center rounded-full bg-[#2a1813] font-display text-lg font-bold text-white" aria-hidden="true">{review.initial}</span>
+                    <div class="min-w-0">
+                      <h3 class="truncate font-display text-lg font-bold">{review.name}</h3>
+                      <p class="mt-1 text-sm text-[#89756a]"><span aria-hidden="true">{review.flag}</span> {review.country}</p>
+                    </div>
+                  </div>
+                  {review.badge && <span class="rounded-full bg-[#f1eeeb] px-3 py-1 text-right text-[.68rem] font-bold leading-4 text-[#66534a]">{review.badge}</span>}
+                </header>
+
+                <div class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <span class="text-lg tracking-[.12em] text-[#e2a51f]" aria-label="5 out of 5 stars">★★★★★</span>
+                  <span class="text-sm font-extrabold">5.0</span>
+                  <span class="text-xs font-semibold text-[#89756a]">Verified Fiverr review</span>
+                </div>
+
+                <blockquote class="mt-5 text-base leading-7 text-[#45372f]">{review.preview}</blockquote>
+                {review.more && (
+                  <details class="group mt-3">
+                    <summary class="focus-ring w-fit cursor-pointer list-none rounded text-sm font-extrabold text-copper underline decoration-copper/30 underline-offset-4">
+                      <span class="group-open:hidden">Read more</span>
+                      <span class="hidden group-open:inline">Read less</span>
+                    </summary>
+                    <p class="mt-3 text-base leading-7 text-[#45372f]">{review.more}</p>
+                  </details>
+                )}
+
+                <footer class="mt-auto flex gap-7 border-t border-[#eadfd5] pt-6 text-sm">
+                  <div><strong class="block font-display text-base">{review.price}</strong><span class="text-[#89756a]">Price</span></div>
+                  <div class="border-l border-[#ded2c8] pl-7"><strong class="block font-display text-base">{review.duration}</strong><span class="text-[#89756a]">Duration</span></div>
+                </footer>
+              </article>
+            ))}
           </div>
-          <p class="mt-4 text-xs text-[#8a776d]">Feedback summarized from verified reviews on the linked Fiverr gig.</p>
+          <p class="mt-4 text-xs text-[#8a776d]">Review text reproduced from verified Fiverr feedback provided by these clients.</p>
         </div>
       </section>
 
