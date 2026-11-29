@@ -209,7 +209,7 @@ const schema = {
             <p class="mt-7 max-w-[610px] text-[clamp(1.05rem,1.8vw,1.25rem)] leading-8 text-white/72">I design and redesign professional Wix websites that build trust, work beautifully on mobile, and guide visitors toward contacting or buying from you.</p>
             <div class="mt-9 flex flex-col gap-3 sm:flex-row">
               <a href={fiverrUrl} target="_blank" rel="noreferrer" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-gold px-7 text-base font-extrabold text-ink shadow-[0_16px_45px_rgba(244,199,91,.18)] transition hover:-translate-y-1 hover:bg-[#ffda76]">Continue safely on Fiverr</a>
-              <a href={whatsappUrl} class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl bg-[#25d366] px-7 text-base font-extrabold text-[#073d25] transition hover:-translate-y-1 hover:bg-[#4ae27d]">Discuss your preview</a>
+              <a href="#preview" class="focus-ring inline-flex min-h-14 items-center justify-center rounded-xl border border-white/25 bg-white/10 px-7 text-base font-extrabold text-white transition hover:-translate-y-1 hover:bg-white/15">Discuss your preview</a>
             </div>
             <p class="mt-5 text-sm leading-6 text-white/65">Prefer email? <a href={emailUrl} class="focus-ring rounded font-bold text-white underline decoration-white/30 underline-offset-4">Email Valroy</a>. No obligation — reply “No” and your private preview will be removed.</p>
             <p class="mt-3 text-sm text-white/65">Fixed-price launch offer from <strong class="text-white">$50</strong> · No payment by email · Fiverr order protection</p>
@@ -226,7 +226,7 @@ const schema = {
           ].map(([value, label]) => <div class="min-h-[104px] border-white/15 bg-white/[.025] px-5 py-5 first:border-0 md:border-l"><strong class="block font-display text-2xl text-[#ffd261]">{value}</strong><span class="mt-1 block text-xs font-bold uppercase tracking-[.11em] text-white/80">{label}</span></div>)}
       </div>
 
-      <section id="preview" class="bg-white py-20 sm:py-24">
+      <section id="preview" class="scroll-mt-24 bg-white py-20 sm:py-24">
         <div class="container-shell grid items-start gap-12 lg:grid-cols-[.9fr_1.1fr] lg:gap-24">
           <div class="reveal">
             <p class="eyebrow mb-5 text-copper">Your private redesign preview</p>
@@ -236,6 +236,18 @@ const schema = {
               <strong class="block font-display text-base text-ink">There is no obligation.</strong>
               Your private preview stays available for seven days. If it is not right for you, simply reply “No” and I will remove it immediately.
             </div>
+            <a
+              href={whatsappUrl}
+              aria-label="Open WhatsApp and discuss your private redesign preview with Valroy"
+              class="focus-ring mt-6 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-[#25d366] px-6 text-center font-extrabold text-[#073d25] shadow-[0_14px_35px_rgba(37,211,102,.2)] transition hover:-translate-y-1 hover:bg-[#4ae27d] sm:w-auto"
+            >
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.5 11.5a8.5 8.5 0 0 1-12.57 7.46L3 20.5l1.55-4.76A8.5 8.5 0 1 1 20.5 11.5Z"></path>
+                <path d="M8.35 7.9c.22-.48.45-.49.67-.5h.57c.18 0 .4.07.5.34l.7 1.71c.08.22.04.42-.12.61l-.53.62c-.16.18-.18.35-.06.57.66 1.16 1.59 2.07 2.74 2.68.2.11.38.09.54-.1l.69-.81c.18-.22.39-.27.62-.17l1.64.77c.25.12.34.29.32.51-.08.72-.44 1.38-1.04 1.79-.56.39-1.24.48-2 .27-1.82-.5-3.54-1.54-4.87-2.93-1.17-1.22-2.05-2.69-2.39-4.16-.17-.76-.07-1.42.31-1.94.2-.28.44-.49.71-.6Z" fill="currentColor" stroke="none"></path>
+              </svg>
+              Discuss your preview on WhatsApp
+            </a>
+            <p class="mt-3 text-sm text-[#6d5a50]">This opens the WhatsApp app with a message ready to send.</p>
           </div>
           <ol class="grid gap-0">
             {[
