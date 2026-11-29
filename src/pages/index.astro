@@ -77,15 +77,16 @@ const schema = {
             <p class="mt-5 text-sm text-white/50">Fixed-price launch offer from <strong class="text-white">$50</strong> · No payment by email · Fiverr order protection</p>
           </div>
         </div>
-        <div class="container-shell relative z-10 -mt-8 grid grid-cols-2 overflow-hidden rounded-2xl border border-white/10 bg-white/[.06] backdrop-blur-xl md:grid-cols-4">
+      </section>
+
+      <div class="container-shell relative z-20 -mt-16 grid grid-cols-2 overflow-hidden rounded-2xl border border-white/10 bg-[#2a1b17]/95 text-white shadow-[0_24px_60px_rgba(31,17,13,.22)] backdrop-blur-xl md:grid-cols-4">
           {[
             ['Level 2', 'Fiverr seller'],
             ['5.0', 'Gig rating'],
             ['11', 'Verified gig reviews'],
             ['~1 hour', 'Average response'],
           ].map(([value, label]) => <div class="border-white/10 px-5 py-5 first:border-0 md:border-l"><strong class="block font-display text-2xl text-gold">{value}</strong><span class="mt-1 block text-xs font-semibold uppercase tracking-[.11em] text-white/55">{label}</span></div>)}
-        </div>
-      </section>
+      </div>
 
       <section id="why" class="bg-cream py-24 sm:py-32">
         <div class="container-shell grid items-start gap-14 lg:grid-cols-[.82fr_1.18fr] lg:gap-24">
