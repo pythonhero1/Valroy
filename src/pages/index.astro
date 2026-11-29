@@ -22,6 +22,7 @@ const portfolioSamples = [
     headline: 'A cleaner website that helps visitors explore treatments and book.',
     description: 'A responsive Wix redesign for a Woodford Green beauty and wellbeing business, with clearer treatments, trust signals, and booking options.',
     url: 'https://www.blublu.uk/',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.blublu.uk%2F?w=1200',
     linkLabel: 'View live website',
     accent: '#72a9dc',
     surface: '#edf7ff',
@@ -34,6 +35,7 @@ const portfolioSamples = [
     headline: 'A simple storefront built around warmth, safety, and easy shopping.',
     description: 'A mobile-friendly Wix shopping experience for children’s winter car seat ponchos, designed to keep the products and purchase path clear.',
     url: 'https://kocozee.com/',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fkocozee.com%2F?w=1200',
     linkLabel: 'View live website',
     accent: '#cf789b',
     surface: '#fff0f5',
@@ -46,6 +48,7 @@ const portfolioSamples = [
     headline: 'A refined website experience for services, education, and enquiries.',
     description: 'An ongoing Wix refresh for a medical aesthetics practice, covering service discovery, professional credibility, and clearer client contact paths.',
     url: 'https://www.lovetheskinlab.com/',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.lovetheskinlab.com%2F?w=1200',
     linkLabel: 'View client website',
     accent: '#b98a64',
     surface: '#fbf3ec',
@@ -58,6 +61,7 @@ const portfolioSamples = [
     headline: 'A more engaging path from event discovery to enquiry.',
     description: 'A Wix rebrand and refresh project focused on a stronger landing page and a repeatable event-page experience.',
     url: 'https://www.craftyteambuilding.co.uk/',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.craftyteambuilding.co.uk%2F?w=1200',
     linkLabel: 'View client website',
     accent: '#eb8d45',
     surface: '#fff3e9',
@@ -70,6 +74,7 @@ const portfolioSamples = [
     headline: 'A professional platform for expertise, methods, and media.',
     description: 'An eight-page Wix Studio redesign direction for a sport psychologist, bringing services, frameworks, podcast content, and contact paths together.',
     url: 'https://valroysmith0.wixstudio.com/parsapeykar',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fvalroysmith0.wixstudio.com%2Fparsapeykar?w=1200',
     linkLabel: 'View redesign preview',
     accent: '#6588b9',
     surface: '#eef4fb',
@@ -82,6 +87,7 @@ const portfolioSamples = [
     headline: 'A clearer digital journey for education, events, and consultation.',
     description: 'A Wix client project covering the homepage, speaking, events, consultation, and EMDR education pages.',
     url: 'https://a2mend.net/',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fa2mend.net%2F?w=1200',
     linkLabel: 'View client website',
     accent: '#769f8b',
     surface: '#eef7f2',
@@ -94,6 +100,7 @@ const portfolioSamples = [
     headline: 'A thoughtful website direction for an established professional practice.',
     description: 'A multi-page Wix redesign project focused on preserving useful content while improving clarity, structure, and the visitor journey.',
     url: 'https://www.violeta-emdr.com/mediarequest',
+    snapshot: 'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fwww.violeta-emdr.com%2Fmediarequest?w=1200',
     linkLabel: 'View client website',
     accent: '#9a82bd',
     surface: '#f5f0fb',
@@ -282,6 +289,7 @@ const schema = {
                     <span class="text-[10px] font-extrabold uppercase tracking-[.14em] text-black/50">Client project {sample.number}</span>
                   </div>
                   <div class="sample-canvas relative grid min-h-[350px] content-center overflow-hidden p-7 sm:min-h-[390px] sm:p-10">
+                    <img src={sample.snapshot} alt="" width="1200" height="800" loading="lazy" decoding="async" aria-hidden="true" class="pointer-events-none absolute inset-0 size-full object-cover object-top opacity-[.15]" />
                     <div class="sample-glow absolute -right-16 top-8 size-64 rounded-full opacity-35 blur-3xl"></div>
                     <div class="relative z-10 max-w-[28rem]">
                       <span class="sample-accent text-xs font-extrabold uppercase tracking-[.14em]">{sample.eyebrow}</span>
